@@ -40,3 +40,5 @@ Ce projet a été réalisé dans le cadre du TP CN3 sur l'utilisation de Git et 
 
 \- \*\*Environnement de développement :\*\* IDE Java (IntelliJ IDEA / Eclipse / VS Code) et terminal
 
+## État du projet
+Version fonctionnelle finalisée en Java et suivie avec Git/GitHub.
