@@ -34,12 +34,26 @@ public class Etudiant {
     }
 
     public String obtenirAppreciation() {
-        return "Non évalué";
+        double moyenne = calculerMoyenne();
+        if (notes.isEmpty()) {
+            return "Aucune note";
+        } else if (moyenne >= 16) {
+            return "Très bien";
+        } else if (moyenne >= 14) {
+            return "Bien";
+        } else if (moyenne >= 12) {
+            return "Assez bien";
+        } else if (moyenne >= 10) {
+            return "Passable";
+        } else {
+            return "Insuffisant";
+        }
     }
 
     public void afficherBilan() {
         System.out.println("Étudiant : " + nom);
         System.out.println("Notes : " + (notes.isEmpty() ? "aucune" : notes));
         System.out.printf("Moyenne : %.2f / 20%n", calculerMoyenne());
+        System.out.println("Appréciation : " + obtenirAppreciation());
     }
 }
